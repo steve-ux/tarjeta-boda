@@ -32,7 +32,7 @@ function Inicio() {
       <a href='https://photos.app.goo.gl/hHHZKGedB8GiZHtD7' target='_blank' rel='noreferrer'><button className='botones'>Álbum Digital</button></a>
       <div style={{ position: 'relative', display: 'inline-block', width: '400px' }}>
   <img 
-    src="/assets/Final Boda.png" 
+    src="/tarjeta-boda/assets/Final Boda.png" 
     alt="Frase final boda de Estefi y Cristian" 
     style={{ width: '100%' }} 
   />
