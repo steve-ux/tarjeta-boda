@@ -20,7 +20,11 @@ function Inicio() {
         <source src={`${process.env.PUBLIC_URL}/Christina-Perri-A-Thousand-Years.mp3`} type="audio/mpeg" />
           Tu navegador no soporta el reproductor de audio.
         </audio>
-      <img src="../public/assets/Frase Boda.png" alt="Frase boda de Estefi y Cristian" width="400"/>
+      <img
+      src={`${process.env.PUBLIC_URL}/assets/Tarjeta Boda.png`}
+      alt="Frase boda de Estefi y Cristian"
+      width="400"
+      />
       <img src="/assets/Horario Boda.png" alt="Horario boda de Estefi y Cristian" width="400"/>
       <Reloj/>
       <img src="/assets/Salon Boda.png" alt="Ubicacion salon boda de Estefi y Cristian" width="400"/>
